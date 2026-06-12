@@ -1,0 +1,6 @@
+{
+  "name": "FIFA English Coach",
+  "description": "联手2026世界杯顶级球星的FIFA Online风格英语学习与晨起唤醒训练营，包含球星晨醒唤醒、每日世界杯英语新闻和10个足球英语单词跟读训练。",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
